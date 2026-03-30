@@ -11,6 +11,28 @@ import { BlogPost } from '../interfaces/blog-post.interface';
 export class BlogService {
   private posts: BlogPost[] = [
     {
+      slug: '365-dni-na-zielono-github-streak',
+      title: '365 dni na zielono. Jak rok codziennego kodowania zmienił moje podejście do pracy. 🚀',
+      date: 'March 30, 2026',
+      excerpt: 'Dziś jest ten dzień. Mój grid na profilu świeci się w całości na zielono. 🟩 Poznaj lekcje, które wyniosłem z tego wyzwania.',
+      tags: ['GitHub', 'Programming', 'SoftwareDevelopment', 'Consistency', 'GrowthMindset', 'CodingLife', '100DaysOfCode', 'Programowanie'],
+      image: 'assets/img/png/github-365-green-streak.png',
+      content: `
+        <p>365 dni na zielono. Jak rok codziennego kodowania zmienił moje podejście do pracy. 🚀</p>
+        <p>Podejmowałem kilka prób. Raz się nie udało, drugi raz też. Miałem przerwy, ale cel pozostawał ambitny: przez okrągły rok, każdego dnia, wysłać przynajmniej jeden commit na GitHub.</p>
+        <p>Dziś jest ten dzień. Mój grid na profilu świeci się w całości na zielono. 🟩</p>
+        <h2>Czego nauczyło mnie to wyzwanie?</h2>
+        <ul>
+            <li><strong>Dyscyplina ponad motywację:</strong> Nie zawsze mi się chciało. Były wyjazdy, choroby i gorsze dni. Niezależnie od tego, czy był to „świątek, piątek czy niedziela” – kod musiał trafić do repozytorium.</li>
+            <li><strong>Walka z perfekcjonizmem:</strong> Przyznam szczerze – nie każdy commit był przełomowy. Czasami w gorsze dni były to drobne poprawki, byle utrzymać nawyk.</li>
+            <li><strong>Realne efekty:</strong> Dzięki tej regularności stworzyłem ogromną liczbę projektów, którymi dzieliłem się z Wami tutaj na bieżąco.</li>
+        </ul>
+        <p>Jestem z tego wyniku autentycznie dumny. Rzadko udaje się utrzymać taką ciągłość przez 365 dni bez ani jednej przerwy. To wyzwanie pokazało mi, że małe, codzienne kroki prowadzą do ogromnych rezultatów.</p>
+        <p>Dajcie znać w komentarzach – stawiacie na intensywne zrywy pracy czy taką codzienną rutynę? 👇</p>
+        <p>#GitHub #Programming #SoftwareDevelopment #Consistency #GrowthMindset #CodingLife #100DaysOfCode #Programowanie</p>
+      `
+    },
+    {
       slug: 'skille-w-swiecie-llm-czym-sa-i-jak-je-tworzyc',
       title: 'Skille w Świecie LLM: Czym Są i Jak Je Tworzyć?',
       date: 'March 22, 2026',
