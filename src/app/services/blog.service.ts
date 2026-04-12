@@ -11,6 +11,56 @@ import { BlogPost } from '../interfaces/blog-post.interface';
 export class BlogService {
   private posts: BlogPost[] = [
     {
+      slug: 'stitch-google-ai-design-tool',
+      title: 'Stitch od Google: Czy AI zastąpi designerów? Moje pierwsze wrażenia.',
+      date: 'April 12, 2026',
+      excerpt: 'Frontend developer, który sam projektuje? Dzisiaj AI zmienia zasady gry. Sprawdzam Stitch – nowe narzędzie od Google do generowania designów.',
+      tags: ['AI', 'Frontend', 'WebDesign', 'Google', 'WebDevelopment', 'ArtificialIntelligence', 'UXUI', 'Productivity'],
+      image: 'assets/img/png/stitch-designer-meme.png',
+      content: `
+        <p>Frontend developer, który sam projektuje? Jeszcze niedawno powiedziałbym: „zapomnij”. Dzisiaj AI zmienia zasady gry.</p>
+        <p>Kolega pokazał mi ostatnio narzędzie od Google (Stitch), które potrafi wygenerować kompletny design strony lub aplikacji na podstawie jednego promptu.</p>
+        <p>Moje pierwsze wrażenia? Jestem oczarowany.</p>
+        <ul>
+            <li><strong>Jakość:</strong> Designy wyglądają naprawdę solidnie.</li>
+            <li><strong>Eksport:</strong> Możliwość pobrania kodu HTML lub plików do Figmy to „game changer”.</li>
+            <li><strong>Dostępność:</strong> Na ten moment narzędzie jest darmowe.</li>
+        </ul>
+        <p>Jako frontendowiec zawsze czułem barierę, gdy nie miałem pod ręką designera. Jeśli nie dostałem gotowego, ładnego UI, trudno było mi „wyczarować” coś estetycznego z głowy. Teraz czuję, że moje możliwości drastycznie wzrosły.</p>
+        <p>W kilka chwil przygotowałem projekty, które wcześniej zajęłyby mi dni. To rozwiązanie, na które czekałem.</p>
+        <p>A Ty jak radzisz sobie z designem w swoich projektach? Korzystasz już z pomocy AI, czy wolisz tradycyjną współpracę z UI Designerem? Daj znać w komentarzu! 👇</p>
+        <p>#AI #Frontend #WebDesign #Google #WebDevelopment #ArtificialIntelligence #UXUI #Productivity</p>
+      `
+    },
+    {
+      slug: 'nauka-slowek-ai-vocabulary-learning-app',
+      title: 'Nauka Słówek - AI Vocabulary Learning App: Jak AI zmieniło moją naukę angielskiego 🚀',
+      date: 'April 5, 2026',
+      excerpt: 'Kolejna lista słówek do „wykucia” na blachę? Miałem dość. 🥱 Ostatnio zderzyłem się ze ścianą – nauka angielskiego stała się dla mnie po prostu nudna. Zamiast szukać gotowej apki, napisałem własną.',
+      tags: ['programowanie', 'sztucznainteligencja', 'reactjs', 'learningenglish', 'edtech', 'productivity', 'opensource', 'ai', 'personalbrand'],
+      image: 'assets/img/png/ai-vocabulary-meme.jpg',
+      content: `
+        <p>Kolejna lista słówek do „wykucia” na blachę? Miałem dość. 🥱</p>
+        <p>Ostatnio zderzyłem się ze ścianą – nauka angielskiego stała się dla mnie po prostu nudna. Przerzucanie kart w Anki czy mechaniczne powtarzanie tłumaczeń przestało przynosić efekty. Brakowało mi kontekstu i frajdy.</p>
+        <p>Zamiast jednak szukać kolejnej gotowej apki, postanowiłem... napisać własną, wykorzystując potęgę AI. 🤖</p>
+        <h2>Tak powstała Nauka Słówek - AI Vocabulary Learning App.</h2>
+        <p>Jak to działa? Wpisuję słowa, których chcę się nauczyć, a model GPT-4o-mini generuje dla mnie spójną, angażującą historię. To nie są przypadkowe zdania – to żywy język, w którym moje słówka nabierają znaczenia.</p>
+        <h3>Co udało mi się wdrożyć?</h3>
+        <ul>
+            <li>✨ <strong>Interaktywność:</strong> Klikasz w słowo w tekście i natychmiast widzisz tłumaczenie w animowanym dymku.</li>
+            <li>❓ <strong>Inteligentne Quizy:</strong> AI sama tworzy pytania sprawdzające, czy naprawdę zrozumiałem historię.</li>
+            <li>🎨 <strong>Design:</strong> Postawiłem na nowoczesny Glassmorphism i płynne animacje (Framer Motion).</li>
+            <li>🛡️ <strong>Prywatność:</strong> Klucz API użytkownika jest bezpieczny – przechowywany tylko lokalnie w przeglądarce.</li>
+        </ul>
+        <p>Od pomysłu do działającego narzędzia dzieliło mnie naprawdę niewiele dzięki wsparciu AI. To pokazuje, jak bardzo zmienia się dziś proces tworzenia oprogramowania.</p>
+        <p>Chcesz przetestować? Cały projekt udostępniam jako Open Source. Możesz go pobrać, uruchomić i dostosować pod siebie.</p>
+        <p>👇 Link do repozytorium na GitHubie znajdziesz w pierwszym komentarzu!</p>
+        <img src="assets/img/png/ai-vocabulary-meme.jpg" alt="Meme">
+        <p>Ciekaw jestem, jak Wy radzicie sobie z nudą podczas nauki? Macie swoje sprawdzone metody czy też wspomagacie się własnymi narzędziami? Dajcie znać w komentarzach! 💬</p>
+        <p>#programowanie #sztucznainteligencja #reactjs #learningenglish #edtech #productivity #opensource #ai #personalbrand</p>
+      `
+    },
+    {
       slug: '365-dni-na-zielono-github-streak',
       title: '365 dni na zielono. Jak rok codziennego kodowania zmienił moje podejście do pracy. 🚀',
       date: 'March 30, 2026',
