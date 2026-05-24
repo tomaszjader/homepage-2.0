@@ -4,7 +4,8 @@
     "SKILLS": "Skills",
     "PROJECTS": "Projects",
     "BLOG": "Blog",
-    "CONTACT": "Contact"
+    "CONTACT": "Contact",
+    "COURSE": "Course"
   },
   "ABOUT": {
     "HEADER_PREFIX": "My name is Tomasz and I'm a",
@@ -81,5 +82,20 @@
     "BACK_TO_BLOG": "Back to Blog",
     "READ_MORE": "Read more",
     "BACK_TO_LIST": "Back to list"
+  },
+  "COURSE": {
+    "EYEBROW": "New course",
+    "TITLE": "Course on AI agents, RAG, and LLM integrations",
+    "LEAD": "A practical preview of a free course for people who want to build AI apps that use tools, company data, and automations instead of stopping at simple prompting.",
+    "PRIMARY_CTA": "",
+    "SECONDARY_CTA": "Read AI posts",
+    "INTRO_TITLE": "What will be inside",
+    "INTRO_TEXT": "The course will walk through designing AI agents, building RAG, using tools, function calling and MCP, then assembling everything into working processes. The focus will be on practice, code and real architectural decisions.",
+    "STATUS_LABEL": "Status",
+    "STATUS_VALUE": "Free course. Lessons will be released week by week",
+    "FOR_WHOM_TITLE": "Who it is for",
+    "POINT_1": "For developers who want to go deeper into AI than just using chat.",
+    "POINT_2": "For people building automations, assistants and tools based on data.",
+    "POINT_3": "For anyone curious about MCP, RAG, function calling and practical agentic workflows."
   }
 }

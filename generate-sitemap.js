@@ -28,6 +28,11 @@ try {
     <loc>${baseUrl}/blog</loc>
     <lastmod>${currentDate}</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>${baseUrl}/kurs</loc>
+    <lastmod>${currentDate}</lastmod>
+    <priority>0.8</priority>
   </url>`;
 
     slugs.forEach(slug => {

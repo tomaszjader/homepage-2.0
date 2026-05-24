@@ -1,0 +1,62 @@
+<div class="course-page">
+  <app-navbar-section></app-navbar-section>
+
+  <main class="course">
+    <section class="course__hero">
+      <div class="course__eyebrow">{{ 'COURSE.EYEBROW' | translate }}</div>
+      <h1 class="course__title">{{ 'COURSE.TITLE' | translate }}</h1>
+      <p class="course__lead">{{ 'COURSE.LEAD' | translate }}</p>
+
+      <div class="course__actions">
+        <a routerLink="/blog" class="course__button">
+          {{ 'COURSE.SECONDARY_CTA' | translate }}
+        </a>
+      </div>
+    </section>
+
+    <section class="course__intro">
+      <div>
+        <h2>{{ 'COURSE.INTRO_TITLE' | translate }}</h2>
+        <p>{{ 'COURSE.INTRO_TEXT' | translate }}</p>
+      </div>
+      <div class="course__status">
+        <span>{{ 'COURSE.STATUS_LABEL' | translate }}</span>
+        <strong>{{ 'COURSE.STATUS_VALUE' | translate }}</strong>
+      </div>
+    </section>
+
+    <section class="course__grid" aria-label="Program kursu">
+      <article class="course-card" *ngFor="let module of courseModules">
+        <div class="course-card__top">
+          <div class="course-card__dot"></div>
+          <div class="course-card__dot"></div>
+          <div class="course-card__dot"></div>
+        </div>
+
+        <div class="course-card__content">
+          <h2 class="course-card__title">{{ module.title }}</h2>
+          <p class="course-card__description">{{ module.description }}</p>
+
+          <div class="course-card__tags">
+            <span class="course-card__tag" *ngFor="let topic of module.topics">#{{ topic }}</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="course__for-whom">
+      <h2>{{ 'COURSE.FOR_WHOM_TITLE' | translate }}</h2>
+      <div class="course__points">
+        <p>{{ 'COURSE.POINT_1' | translate }}</p>
+        <p>{{ 'COURSE.POINT_2' | translate }}</p>
+        <p>{{ 'COURSE.POINT_3' | translate }}</p>
+      </div>
+    </section>
+
+    <div class="back-link">
+      <a routerLink="/" class="back-link__anchor">&larr; {{ 'BLOG.BACK_TO_HOME' | translate }}</a>
+    </div>
+  </main>
+
+  <app-footer-section></app-footer-section>
+</div>
