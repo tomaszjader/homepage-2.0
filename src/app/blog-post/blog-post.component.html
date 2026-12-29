@@ -19,6 +19,9 @@
       </div>
     </div>
 
+    <img *ngIf="post.image && post.imageAlt" class="post-illustration"
+         [src]="post.image" [alt]="post.imageAlt">
+
     <div class="blog-post-content" [innerHTML]="post.content"></div>
   </main>
 

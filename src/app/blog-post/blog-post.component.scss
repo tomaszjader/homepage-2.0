@@ -8,6 +8,13 @@
   flex-direction: column;
 }
 
+.post-illustration {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 2rem;
+}
+
 .blog-post-container {
   flex: 1;
   max-width: 800px;

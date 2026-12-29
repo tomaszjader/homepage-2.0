@@ -6,4 +6,5 @@ export interface BlogPost {
     content: string;
     tags?: string[];
     image?: string;
+    imageAlt?: string;
 }

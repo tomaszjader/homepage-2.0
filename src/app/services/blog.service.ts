@@ -11,6 +11,192 @@ import { BlogPost } from '../interfaces/blog-post.interface';
 export class BlogService {
   private posts: BlogPost[] = [
     {
+      slug: 'fluento-jak-cwicze-mowienie-po-angielsku-i-chinsku',
+      title: "Fluento – jak ćwiczę mówienie po angielsku i chińsku",
+      date: 'December 28, 2026',
+      tags: ["Języki","Fluento"],
+      excerpt: "Mam już czterocyfrową serię na Duolingo. I na pewno nauczyłem się jednej rzeczy. Żeby codziennie odpalać Duolingo. XD",
+      image: 'assets/img/linkedin/7543442783055986689.jpeg',
+      imageAlt: 'Drake wybiera programowanie aplikacji zamiast nauki języka',
+      content: `
+        <p>Mam już czterocyfrową serię na Duolingo. I na pewno nauczyłem się jednej rzeczy. Żeby codziennie odpalać Duolingo. XD</p>
+        <p>Korzystałem też z Anki, ale brakowało mi ćwiczenia wymowy. Bo co z tego, że znam znaczenie słowa, skoro nie wiem, jak je wypowiedzieć? Szczególnie w chińskim, gdzie nawet patrząc na zapisane słowo, niekoniecznie wiem, jak je przeczytać.</p>
+        <p>Zacząłem szukać metod, z których korzystają poligloci. No i jak przystało na programistę, zamiast uczyć się języka, stworzyłem aplikację do nauki języka. Tak powstało Fluento. 🦙</p>
+        <p>W pierwszej wersji uczę się słówek w całych zdaniach, mówię równocześnie z lektorem (shadowing) i odpowiadam na głos w symulowanych dialogach. Ćwiczę też rozpoznawanie czterech tonów w chińskim. Materiał wraca w coraz większych odstępach czasu.</p>
+        <p>Na start przygotowałem angielski i chiński. Czy dzięki temu faktycznie zacznę lepiej mówić? Jeszcze nie wiem. Będę własnym królikiem doświadczalnym. 🐰</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7543442783055986689/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'ktora-swinka-chrumkne-a-pierwszal-test-gpt-6-3-astra',
+      title: "Która świnka chrumknęła pierwsza? Test GPT-6.3 Astra",
+      date: 'December 20, 2026',
+      tags: ["AI","Higgsfield","Frontend"],
+      excerpt: "Pamiętacie, jak hodowałem kury na balkonie? Na czwartym piętrze zamieszkała krowa, a na piątym dwie świnki. 😂",
+      image: 'assets/img/linkedin/7540544065805938688.jpeg',
+      imageAlt: 'Chrumka i Łatka na nagraniu analizowanym przez Astrę',
+      content: `
+        <p>Pamiętacie, jak hodowałem kury na balkonie? Na czwartym piętrze zamieszkała krowa, a na piątym dwie świnki. 😂</p>
+        <p>Astra potrafi analizować obraz i dźwięk razem, a nawet wrócić do fragmentu filmu i przyjrzeć się większej liczbie klatek. OpenAI pokazało, jak z nagrania meczu i odgłosów uderzeń rakiety model odtworzył tor lotu piłki w 3D.</p>
+        <p>Ja oczywiście miałem równie ambitne zastosowanie. Dałem Astrze <a href="https://lnkd.in/dPu_eftX">projekt o hodowli kur</a> i poprosiłem o dwa warianty.</p>
+        <p>🐄 <a href="https://lnkd.in/dzhvKXBp">BalconyCow</a> – historia Mućki i kalkulator zużycia mleka do kawy.</p>
+        <p>🐷 <a href="https://lnkd.in/dWYKXxJx">BalconyPig</a> – historia Chrumki i Łatki z wirtualną skarbonką.</p>
+        <p>W obu film reaguje na przewijanie strony. Po kliknięciu „Posłuchaj” możemy usłyszeć balkonowych lokatorów. Grafiki i filmy powstały w Higgsfieldzie.</p>
+        <p>Która świnka chrumknęła pierwsza? Z samej transkrypcji „chrum, chrum” ciężko ustalić sprawcę. Obejrzałem oba nagrania z dźwiękiem. Pierwsza chrumka Chrumka, a chwilę później odpowiada jej Łatka. 😄</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7540544065805938688/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'dot-czy-musel-komu-powierzy-bym-comiesieczny-arkusz',
+      title: "Dot czy Muse? Komu powierzyłbym comiesięczny arkusz",
+      date: 'December 13, 2026',
+      tags: ["AI","ChatGPT","Meta"],
+      excerpt: "Kropek znalazł mi buga. Meta twierdzi, że jej agent może mi pomóc odzyskać kasę za zwrot.",
+      image: 'assets/img/linkedin/7537997429103800320.jpeg',
+      imageAlt: 'Dwaj Spider-Mani jako Dot i Muse wskazują na siebie',
+      content: `
+        <p>Kropek znalazł mi buga. Meta twierdzi, że jej agent może mi pomóc odzyskać kasę za zwrot.</p>
+        <p>Kropek to mój Dot od ChatGPT. Zajrzał do repozytorium Szeptuchy i sam zaproponował poprawkę. Do pracy przy projekcie wybrałbym właśnie jego, bo z ChatGPT mogę też zlecić zadanie w Codexie.</p>
+        <p>Muse od Mety dałbym sprawy typu „znajdź mi nocleg” albo „sprawdź, co z moim zwrotem”. Według Mety agent może wejść na stronę, wypełnić formularz i pociągnąć sprawę dalej pod moim nadzorem.</p>
+        <p>Kropek sam zauważył, że co miesiąc robię ten sam arkusz. Dałbym więc obu agentom identyczne zadanie. Macie mój grudniowy arkusz, przygotujcie wersję na styczeń. Ciekawe, czy któryś ogarnie to szybciej, niż ja zdążę kliknąć „Utwórz kopię” i poprawić daty.</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7537997429103800320/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'jak-dot-znalaz-b-ad-w-szeptusze-i-zosta-kropkiem',
+      title: "Jak Dot znalazł błąd w Szeptusze i został Kropkiem",
+      date: 'December 6, 2026',
+      tags: ["ChatGPT","Szeptucha"],
+      excerpt: "Przetestowałem Dota od ChatGPT. Zanim zdążyłem wymyślić mu imię, znalazł buga w Szeptusze.",
+      image: 'assets/img/linkedin/7535465826083041280.jpeg',
+      imageAlt: 'SpongeBob reaguje na pomysł udostępnienia agentowi repozytorium i kalendarza',
+      content: `
+        <p>Przetestowałem Dota od ChatGPT. Zanim zdążyłem wymyślić mu imię, znalazł buga w Szeptusze.</p>
+        <p>Pogrzebał w repozytorium i sam zaproponował poprawkę. Potem przyjrzał się arkuszowi Google, który co miesiąc robię według tego samego szablonu, i zaproponował przygotowanie kolejnego. Wpuściłem go też do kalendarza i usunął nieaktualne wydarzenia.</p>
+        <p>Najbardziej podoba mi się to, że sam podsuwa rzeczy, o które pewnie bym go nie poprosił. Nigdy nie przyszedł mi do głowy prompt „zrób mi taki sam arkusz na następny miesiąc”. Po prostu go robiłem.</p>
+        <p>Dot może między rozmowami pilnować terminów i zmian w projekcie. Ma własną przeglądarkę w chmurze, więc może robić research przy wyłączonym laptopie. Po podłączeniu komputera może też pracować z lokalnymi plikami i uruchamiać zadania w Codexie. W widoku Aktywność widać, czym się zajmuje.</p>
+        <p>U mnie na razie po prostu miły dodatek. Sprawdzę, ile drobnych spraw zdejmie mi z głowy. Nazwa już jest. Będzie Kropek. Kropka. 🔵</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535465826083041280/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'rok-z-ai-od-jesieni-2025-do-jesieni-2026',
+      title: "Rok z AI od jesieni 2025 do jesieni 2026",
+      date: 'November 29, 2026',
+      tags: ["AI","Codex","Antigravity"],
+      excerpt: "Antigravity ma już rok. Od pierwszego Nano Banana minęło ponad piętnaście miesięcy. A część tych premier nadal mam w głowie jako „to nowe narzędzie, które muszę kiedyś sprawdzić”.",
+      image: 'assets/img/linkedin/7532924328628359168.jpeg',
+      imageAlt: 'Kadr z podpisem „Kurde, jak to wszystko zapiernicza…”',
+      content: `
+        <p>Antigravity ma już rok. Od pierwszego Nano Banana minęło ponad piętnaście miesięcy. A część tych premier nadal mam w głowie jako „to nowe narzędzie, które muszę kiedyś sprawdzić”.</p>
+        <p>Jesienią 2025 po sierpniowej premierze Nano Banana mogłem zmienić tło zdjęcia bez zamieniania bohatera w jego dalekiego kuzyna. W październiku Anthropic pokazał Skills, czyli instrukcje i zasoby ładowane na żądanie. Miesiąc później Antigravity dało agentowi edytor, terminal i przeglądarkę. Dwa dni później pojawiło się Nano Banana Pro.</p>
+        <p>W styczniu przyszedł Cowork z delegowaniem pracy na lokalnych plikach. W lutym aplikacja Codex na macOS pozwoliła prowadzić równoległe zadania w osobnych kopiach repozytorium. W marcu dotarła na Windows.</p>
+        <p>Wiosną i latem, wraz z Glasswing, Mythos i Fable, rozmawialiśmy już o tym, kto powinien mieć dostęp do modeli wykrywających luki w krytycznym oprogramowaniu.</p>
+        <p>W październiku GPT-6 z Intelligent UI zaczął odpowiadać interaktywnymi wykresami, formularzami i narzędziami działającymi w rozmowie.</p>
+        <p>Nadal wraca scena z mojego tekstu o agencie w przeglądarce. AI mówi „zaokrągliłem rogi”, a element wygląda jak cegła. Sprawdzanie wyników pozostało. Za to skala tego, co można zlecić, mocno urosła.</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532924328628359168/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'higgsfield-moje-portfolio-i-owce-w-tatrach',
+      title: "Higgsfield, moje portfolio i owce w Tatrach",
+      date: 'November 22, 2026',
+      tags: ["Higgsfield","MCP","Frontend"],
+      excerpt: "Chciałem przetestować Higgsfielda. Skończyło się na mojej nowej stronie i owcach w Tatrach. 🐑",
+      image: 'assets/img/linkedin/7530397275790110720.jpeg',
+      imageAlt: 'Dwa przyciski i dylemat po podłączeniu Higgsfielda',
+      content: `
+        <p>Chciałem przetestować Higgsfielda. Skończyło się na mojej nowej stronie i owcach w Tatrach. 🐑</p>
+        <p>Oglądałem sporo filmików o tym narzędziu. Możliwości było tyle, że nie wiedziałem, od czego zacząć. Więc oglądałem dalej. Bardzo produktywny etap projektu. 😅</p>
+        <p>W końcu podpiąłem Higgsfielda przez MCP do czatu i poprosiłem o stronę o mnie i moich projektach. Po 17 minutach miałem <a href="https://lnkd.in/dXFZJGgV">pierwszą wersję</a> z animacjami, wideo i efektami reagującymi na przewijanie. Dopasowanie obrazów do treści dało mi więcej pomysłów niż wcześniejsze oglądanie demonstracji.</p>
+        <p>Drugi eksperyment to <a href="https://lnkd.in/duZk9Kik">HALA</a>, koncepcyjna strona zachęcająca do zostania pasterzem w Tatrach. Góry, owce, górale, obrazy i filmy AI oraz przewijanie, które prowadzi przez całą opowieść.</p>
+        <p>A gdyby programowanie mi się znudziło, stronę pod zmianę branży już mam. 😄</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7530397275790110720/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'kaspi-kz-i-lekcja-technologii-w-kazachskiej-taksowce',
+      title: "Kaspi.kz i lekcja technologii w kazachskiej taksówce",
+      date: 'November 9, 2026',
+      tags: ["Podróże","Technologia"],
+      excerpt: "Godzinna rozmowa z taksówkarzem w Kazachstanie dała mi więcej do myślenia o technologii niż niejeden branżowy meetup.",
+      image: 'assets/img/linkedin/7525685138681335808.jpeg',
+      imageAlt: 'Gru opowiada o podróży do Kazachstanu i rozmowie o Znachorze',
+      content: `
+        <p>Godzinna rozmowa z taksówkarzem w Kazachstanie dała mi więcej do myślenia o technologii niż niejeden branżowy meetup.</p>
+        <p>W Polsce mamy BLIKA i świetną bankowość mobilną. A potem pojechałem do Kazachstanu i poznałem Kaspi.kz. Wyobraźcie sobie bank, BLIKA, Allegro i część mObywatela w jednej aplikacji.</p>
+        <p>Płatności QR, przelewy, zakupy z dostawą, raty, bilety, cyfrowe dokumenty, przerejestrowanie samochodu czy odnowienie prawa jazdy. A mój ulubiony konkret? Kartomat. Podchodzisz do urządzenia i odbierasz imienną kartę Kaspi Gold. Według Kaspi zajmuje to do 60 sekund.</p>
+        <p>Podróże czasem aktualizują człowiekowi oprogramowanie w głowie. Chociaż największe zaskoczenie tej rozmowy przyszło z innej strony. Taksówkarz znał „Znachora”. I zacytował mi finałową scenę.</p>
+        <p>Pojechałem do Azji porozmawiać o przyszłości, a dogadaliśmy się dzięki filmowi, który w Polsce leci w każde święta. 😄</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7525685138681335808/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'moje-codzienne-narzedzia-ai',
+      title: "Moje codzienne narzędzia AI",
+      date: 'August 30, 2026',
+      tags: ["Codex","Stitch","AI"],
+      excerpt: "Do programowania używam VS Code z Codexem. Do projektowania interfejsów wybieram Google Stitch.",
+      image: 'assets/img/linkedin/7499947633067835392.jpeg',
+      imageAlt: 'Mózg na kolejnych etapach automatyzacji pracy',
+      content: `
+        <p>Do programowania używam VS Code z Codexem. Do projektowania interfejsów wybieram Google Stitch.</p>
+        <p>Szeptucha Desktop zamienia moje chaotyczne wypowiedzi w notatki bez literówek. Do bezlitosnego sprawdzania pomysłów używam Grill Me od Matta Pococka, a kiedy chcę konkretów bez lania wody, włączam tryb Caveman.</p>
+        <p>A z jakich narzędzi Wy korzystacie do pracy, organizacji i codziennych zadań? Najchętniej poznam takie, które sprawdziły się u Was na co dzień.</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7499947633067835392/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: '365-dni-pisania-na-linkedin-co-czytaliscie-najchetniejl',
+      title: "365 dni pisania na LinkedIn. Co czytaliście najchętniej?",
+      date: 'August 24, 2026',
+      tags: ["LinkedIn","Projekty"],
+      excerpt: "Rok temu zacząłem regularnie pisać na LinkedInie. Nie miałem strategii, lejka sprzedażowego ani rozpisanego „personal brandingu”.",
+      image: 'assets/img/linkedin/7497765034345988096.jpeg',
+      imageAlt: 'Zrzut statystyk publikacji na LinkedIn za ostatni rok',
+      content: `
+        <p>Rok temu zacząłem regularnie pisać na LinkedInie. Nie miałem strategii, lejka sprzedażowego ani rozpisanego „personal brandingu”.</p>
+        <p>Miałem za to side-projecty, eksperymenty z AI i zdecydowanie za dużo pomysłów. Po 365 dniach licznik pokazuje 289 654 wyświetlenia, 34 543 odbiorców, 598 reakcji, 209 komentarzy, 136 zapisów i 341 wejść w linki.</p>
+        <p>Najwięcej wyświetleń zebrały wpisy o roku codziennego commitowania (19 tys.), Szeptusze (17 tys.) i czasie, który tracimy na szukanie jednego zdania w nagraniu (13 tys.).</p>
+        <p>Najlepiej sprawdzały się historie o problemach, które próbowałem rozwiązać. Czasami powstawała aplikacja, czasami automatyzacja, czasami projekt, który umarł po weekendzie.</p>
+        <p>Dziękuję każdemu, kto czytał i komentował. Nie na wszystkie komentarze zdążyłem odpowiedzieć, ale przeczytałem każdy. PS. Moje literówki również miały całkiem niezły zasięg. 😅</p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7497765034345988096/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'kroniki-zadan-planer-w-stylu-rpg',
+      title: "Kroniki Zadań – planer w stylu RPG",
+      date: 'August 16, 2026',
+      tags: ["JavaScript","AI","Grywalizacja"],
+      excerpt: "Zrobiłem task manager, w którym wyniesienie śmieci może uratować królestwo. ⚔️",
+      image: 'assets/img/linkedin/7494859470951473152.jpeg',
+      imageAlt: 'Ekran misji „Oczyść Zapomnianą Cytadelę” w Kronikach Zadań',
+      content: `
+        <p>Zrobiłem task manager, w którym wyniesienie śmieci może uratować królestwo. ⚔️</p>
+        <p>Zwykłe listy zadań są skuteczne. I równie ekscytujące jak instrukcja obsługi drukarki. W Kronikach Zadań „Posprzątaj mieszkanie” zmienia się w „Oczyść zapomnianą komnatę, zanim pochłonie ją chaos”.</p>
+        <p>Fabułę generuje OpenAI, Gemini lub lokalny generator. Za wykonane zadania zdobywasz doświadczenie, rozwijasz postać i przechodzisz kolejne wyprawy. Wszystko działa lokalnie w przeglądarce, bez zewnętrznej bazy.</p>
+        <p>Czasem potrzebuję tylko informacji, że za umycie naczyń dostanę +20 EXP.</p>
+        <p><a href="https://lnkd.in/drZqUdWu">Kod projektu</a> · <a href="https://lnkd.in/dVU7YSjm">Kroniki Zadań</a></p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7494859470951473152/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
+      slug: 'voyageai-od-pietnastu-kart-w-przegladarce-do-planu-podrozy',
+      title: "VoyageAI – od piętnastu kart w przeglądarce do planu podróży",
+      date: 'August 9, 2026',
+      tags: ["Podróże","Gemini","OpenAI"],
+      excerpt: "15 otwartych kart, mapa pełna pinezek, kilka poleceń z Google i pytanie „Dobra, ale co właściwie robimy pierwszego dnia?” 😅",
+      image: 'assets/img/linkedin/7492326391372496898.jpeg',
+      imageAlt: 'Mem o planowaniu wyjazdu ze znajomymi i pierwszym dniu podróży',
+      content: `
+        <p>15 otwartych kart, mapa pełna pinezek, kilka poleceń z Google i pytanie „Dobra, ale co właściwie robimy pierwszego dnia?” 😅</p>
+        <p>Dlatego stworzyłem VoyageAI. Wyjazd można zaplanować w kreatorze albo opisać własnymi słowami. „Zaplanuj mi 5 dni w Rzymie. Lubię historię i dobre jedzenie, nie chcę biegać od atrakcji do atrakcji i mam średni budżet”.</p>
+        <p>Aplikacja przygotowuje harmonogram dzień po dniu, mapę atrakcji, przewodnik kulinarny, orientacyjny budżet i listę rzeczy do spakowania. Można zmieniać punkty wycieczki, zapisywać kolejne podróże i eksportować plan do PDF.</p>
+        <p>Demo działa z Gemini lub OpenAI, a bez klucza API korzysta z przykładowych danych. <a href="https://lnkd.in/dE4AXTNz">Kod VoyageAI</a></p>
+        <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7492326391372496898/">Oryginalny wpis na LinkedIn</a></p>
+      `
+    },
+    {
       slug: 'stitch-google-ai-design-tool',
       title: 'Stitch od Google: Czy AI zastąpi designerów? Moje pierwsze wrażenia.',
       date: 'April 12, 2026',

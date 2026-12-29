@@ -269,7 +269,14 @@
     transition: transform 0.5s ease;
   }
 
-  &:hover &__image {
+  &__image[src*="/linkedin/"] {
+    object-fit: contain;
+    object-position: center;
+    background: var(--bg-primary);
+    transform: none;
+  }
+
+  &:hover &__image:not([src*="/linkedin/"]) {
     transform: scale(1.05);
   }
 
