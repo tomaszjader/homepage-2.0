@@ -24,6 +24,7 @@ export class BlogService {
         <p>Zacząłem szukać metod, z których korzystają poligloci. No i jak przystało na programistę, zamiast uczyć się języka, stworzyłem aplikację do nauki języka. Tak powstało Fluento. 🦙</p>
         <p>W pierwszej wersji uczę się słówek w całych zdaniach, mówię równocześnie z lektorem (shadowing) i odpowiadam na głos w symulowanych dialogach. Ćwiczę też rozpoznawanie czterech tonów w chińskim. Materiał wraca w coraz większych odstępach czasu.</p>
         <p>Na start przygotowałem angielski i chiński. Czy dzięki temu faktycznie zacznę lepiej mówić? Jeszcze nie wiem. Będę własnym królikiem doświadczalnym. 🐰</p>
+        <p><a href="https://tomaszjader.github.io/fluento/index.html">Wypróbuj Fluento</a></p>
         <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7543442783055986689/">Oryginalny wpis na LinkedIn</a></p>
       `
     },
